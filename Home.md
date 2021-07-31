@@ -1,1 +1,1 @@
-Welcome to the url-shorter wiki!
+# [Jak używać](https://github.com/kry008/url-shorter/wiki/Jak-u%C5%BCywa%C4%87)
